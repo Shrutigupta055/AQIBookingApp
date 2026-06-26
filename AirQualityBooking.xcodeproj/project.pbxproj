@@ -1,0 +1,634 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		D39C29C52FEABCAB00D803D1 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = D39C29C42FEABCAB00D803D1 /* Alamofire */; };
+		D39C29C72FEABCB000D803D1 /* GoogleMaps in Frameworks */ = {isa = PBXBuildFile; productRef = D39C29C62FEABCB000D803D1 /* GoogleMaps */; };
+		D39C2A7B2FEAC46B00D803D1 /* AppDelegate.swift.swift in Sources */ = {isa = PBXBuildFile; fileRef = D39C2A7A2FEAC46A00D803D1 /* AppDelegate.swift.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		D39C29A52FEABC1800D803D1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D39C298F2FEABC1700D803D1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D39C29962FEABC1700D803D1;
+			remoteInfo = AirQualityBooking;
+		};
+		D39C29AF2FEABC1800D803D1 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = D39C298F2FEABC1700D803D1 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = D39C29962FEABC1700D803D1;
+			remoteInfo = AirQualityBooking;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		D39C29972FEABC1700D803D1 /* AirQualityBooking.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = AirQualityBooking.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		D39C29A42FEABC1800D803D1 /* AirQualityBookingTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AirQualityBookingTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D39C29AE2FEABC1800D803D1 /* AirQualityBookingUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = AirQualityBookingUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		D39C2A7A2FEAC46A00D803D1 /* AppDelegate.swift.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		D39C29992FEABC1700D803D1 /* AirQualityBooking */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AirQualityBooking;
+			sourceTree = "<group>";
+		};
+		D39C29A72FEABC1800D803D1 /* AirQualityBookingTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AirQualityBookingTests;
+			sourceTree = "<group>";
+		};
+		D39C29B12FEABC1800D803D1 /* AirQualityBookingUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = AirQualityBookingUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		D39C29942FEABC1700D803D1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D39C29C72FEABCB000D803D1 /* GoogleMaps in Frameworks */,
+				D39C29C52FEABCAB00D803D1 /* Alamofire in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D39C29A12FEABC1800D803D1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D39C29AB2FEABC1800D803D1 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		D39C298E2FEABC1700D803D1 = {
+			isa = PBXGroup;
+			children = (
+				D39C2A7A2FEAC46A00D803D1 /* AppDelegate.swift.swift */,
+				D39C29992FEABC1700D803D1 /* AirQualityBooking */,
+				D39C29A72FEABC1800D803D1 /* AirQualityBookingTests */,
+				D39C29B12FEABC1800D803D1 /* AirQualityBookingUITests */,
+				D39C29C32FEABCAB00D803D1 /* Frameworks */,
+				D39C29982FEABC1700D803D1 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		D39C29982FEABC1700D803D1 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				D39C29972FEABC1700D803D1 /* AirQualityBooking.app */,
+				D39C29A42FEABC1800D803D1 /* AirQualityBookingTests.xctest */,
+				D39C29AE2FEABC1800D803D1 /* AirQualityBookingUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D39C29C32FEABCAB00D803D1 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		D39C29962FEABC1700D803D1 /* AirQualityBooking */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D39C29B82FEABC1800D803D1 /* Build configuration list for PBXNativeTarget "AirQualityBooking" */;
+			buildPhases = (
+				D39C29932FEABC1700D803D1 /* Sources */,
+				D39C29942FEABC1700D803D1 /* Frameworks */,
+				D39C29952FEABC1700D803D1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				D39C29992FEABC1700D803D1 /* AirQualityBooking */,
+			);
+			name = AirQualityBooking;
+			packageProductDependencies = (
+				D39C29C42FEABCAB00D803D1 /* Alamofire */,
+				D39C29C62FEABCB000D803D1 /* GoogleMaps */,
+			);
+			productName = AirQualityBooking;
+			productReference = D39C29972FEABC1700D803D1 /* AirQualityBooking.app */;
+			productType = "com.apple.product-type.application";
+		};
+		D39C29A32FEABC1800D803D1 /* AirQualityBookingTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D39C29BB2FEABC1800D803D1 /* Build configuration list for PBXNativeTarget "AirQualityBookingTests" */;
+			buildPhases = (
+				D39C29A02FEABC1800D803D1 /* Sources */,
+				D39C29A12FEABC1800D803D1 /* Frameworks */,
+				D39C29A22FEABC1800D803D1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D39C29A62FEABC1800D803D1 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D39C29A72FEABC1800D803D1 /* AirQualityBookingTests */,
+			);
+			name = AirQualityBookingTests;
+			packageProductDependencies = (
+			);
+			productName = AirQualityBookingTests;
+			productReference = D39C29A42FEABC1800D803D1 /* AirQualityBookingTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		D39C29AD2FEABC1800D803D1 /* AirQualityBookingUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = D39C29BE2FEABC1800D803D1 /* Build configuration list for PBXNativeTarget "AirQualityBookingUITests" */;
+			buildPhases = (
+				D39C29AA2FEABC1800D803D1 /* Sources */,
+				D39C29AB2FEABC1800D803D1 /* Frameworks */,
+				D39C29AC2FEABC1800D803D1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				D39C29B02FEABC1800D803D1 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				D39C29B12FEABC1800D803D1 /* AirQualityBookingUITests */,
+			);
+			name = AirQualityBookingUITests;
+			packageProductDependencies = (
+			);
+			productName = AirQualityBookingUITests;
+			productReference = D39C29AE2FEABC1800D803D1 /* AirQualityBookingUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D39C298F2FEABC1700D803D1 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2630;
+				LastUpgradeCheck = 2630;
+				TargetAttributes = {
+					D39C29962FEABC1700D803D1 = {
+						CreatedOnToolsVersion = 26.3;
+					};
+					D39C29A32FEABC1800D803D1 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = D39C29962FEABC1700D803D1;
+					};
+					D39C29AD2FEABC1800D803D1 = {
+						CreatedOnToolsVersion = 26.3;
+						TestTargetID = D39C29962FEABC1700D803D1;
+					};
+				};
+			};
+			buildConfigurationList = D39C29922FEABC1700D803D1 /* Build configuration list for PBXProject "AirQualityBooking" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = D39C298E2FEABC1700D803D1;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				D39C29C12FEABC7500D803D1 /* XCRemoteSwiftPackageReference "Alamofire" */,
+				D39C29C22FEABC9400D803D1 /* XCRemoteSwiftPackageReference "ios-maps-sdk" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = D39C29982FEABC1700D803D1 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				D39C29962FEABC1700D803D1 /* AirQualityBooking */,
+				D39C29A32FEABC1800D803D1 /* AirQualityBookingTests */,
+				D39C29AD2FEABC1800D803D1 /* AirQualityBookingUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D39C29952FEABC1700D803D1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D39C29A22FEABC1800D803D1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D39C29AC2FEABC1800D803D1 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D39C29932FEABC1700D803D1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				D39C2A7B2FEAC46B00D803D1 /* AppDelegate.swift.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D39C29A02FEABC1800D803D1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		D39C29AA2FEABC1800D803D1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		D39C29A62FEABC1800D803D1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D39C29962FEABC1700D803D1 /* AirQualityBooking */;
+			targetProxy = D39C29A52FEABC1800D803D1 /* PBXContainerItemProxy */;
+		};
+		D39C29B02FEABC1800D803D1 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = D39C29962FEABC1700D803D1 /* AirQualityBooking */;
+			targetProxy = D39C29AF2FEABC1800D803D1 /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		D39C29B62FEABC1800D803D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		D39C29B72FEABC1800D803D1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		D39C29B92FEABC1800D803D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Need location access to find air quality and locations.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.AirQualityBooking;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D39C29BA2FEABC1800D803D1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_NSLocationWhenInUseUsageDescription = "Need location access to find air quality and locations.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.AirQualityBooking;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D39C29BC2FEABC1800D803D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.AirQualityBookingTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AirQualityBooking.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AirQualityBooking";
+			};
+			name = Debug;
+		};
+		D39C29BD2FEABC1800D803D1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.AirQualityBookingTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/AirQualityBooking.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/AirQualityBooking";
+			};
+			name = Release;
+		};
+		D39C29BF2FEABC1800D803D1 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.AirQualityBookingUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AirQualityBooking;
+			};
+			name = Debug;
+		};
+		D39C29C02FEABC1800D803D1 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.example.AirQualityBookingUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = AirQualityBooking;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		D39C29922FEABC1700D803D1 /* Build configuration list for PBXProject "AirQualityBooking" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D39C29B62FEABC1800D803D1 /* Debug */,
+				D39C29B72FEABC1800D803D1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D39C29B82FEABC1800D803D1 /* Build configuration list for PBXNativeTarget "AirQualityBooking" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D39C29B92FEABC1800D803D1 /* Debug */,
+				D39C29BA2FEABC1800D803D1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D39C29BB2FEABC1800D803D1 /* Build configuration list for PBXNativeTarget "AirQualityBookingTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D39C29BC2FEABC1800D803D1 /* Debug */,
+				D39C29BD2FEABC1800D803D1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		D39C29BE2FEABC1800D803D1 /* Build configuration list for PBXNativeTarget "AirQualityBookingUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				D39C29BF2FEABC1800D803D1 /* Debug */,
+				D39C29C02FEABC1800D803D1 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		D39C29C12FEABC7500D803D1 /* XCRemoteSwiftPackageReference "Alamofire" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/Alamofire/Alamofire.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 5.12.0;
+			};
+		};
+		D39C29C22FEABC9400D803D1 /* XCRemoteSwiftPackageReference "ios-maps-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googlemaps/ios-maps-sdk";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.14.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		D39C29C42FEABCAB00D803D1 /* Alamofire */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D39C29C12FEABC7500D803D1 /* XCRemoteSwiftPackageReference "Alamofire" */;
+			productName = Alamofire;
+		};
+		D39C29C62FEABCB000D803D1 /* GoogleMaps */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = D39C29C22FEABC9400D803D1 /* XCRemoteSwiftPackageReference "ios-maps-sdk" */;
+			productName = GoogleMaps;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = D39C298F2FEABC1700D803D1 /* Project object */;
+}
