@@ -21,14 +21,14 @@ extension BookResponseDTO {
             latitude: a.latitude,
             longitude: a.longitude,
             address: a.name,
-            aqi: aqiSafe(a.aqi)
+            aqi: a.aqi
         )
 
         let destination = Location(
             latitude: b.latitude,
             longitude: b.longitude,
             address: b.name,
-            aqi: aqiSafe(b.aqi)
+            aqi:  b.aqi
         )
 
         return Book(
@@ -37,10 +37,6 @@ extension BookResponseDTO {
             destination: destination,
             price: price
         )
-    }
-
-    private func aqiSafe(_ value: Int) -> Int {
-        value
     }
 }
 
