@@ -10,7 +10,7 @@ struct Location: Identifiable, Codable, Equatable {
 
     var nickname: String?
 
-    let aqi: Int
+    var aqi: Int
 
     init(
         id: UUID = UUID(),

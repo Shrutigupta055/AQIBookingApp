@@ -22,7 +22,11 @@ AirQualityRepository {
                 )
             )
 
-        return response.data.aqi
+        guard response.status == "ok",
+              let data = response.data else {
+            throw APIError.serverError
+        }
+
+        return data.aqi
     }
 }
-

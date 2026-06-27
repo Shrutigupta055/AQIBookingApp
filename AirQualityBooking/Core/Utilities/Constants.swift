@@ -6,6 +6,6 @@ enum Constants {
 
     static let mockPrice: Double = 10000
 
-    static let aqiToken = "YOUR_AQI_TOKEN"
+    static let aqiToken = "4239d92d1e7f011c7ea68b3603b68a6f8177f522"
 }
 

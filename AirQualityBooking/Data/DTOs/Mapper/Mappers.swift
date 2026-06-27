@@ -32,6 +32,7 @@ extension BookResponseDTO {
         )
 
         return Book(
+            id: id,
             source: source,
             destination: destination,
             price: price

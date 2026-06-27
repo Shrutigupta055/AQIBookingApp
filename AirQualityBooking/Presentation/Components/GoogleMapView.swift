@@ -1,44 +1,56 @@
 import SwiftUI
-import GoogleMaps
+import MapKit
 
-struct GoogleMapView:
-UIViewRepresentable {
+struct AppleMapView: UIViewRepresentable {
 
     @Binding var latitude: Double
     @Binding var longitude: Double
 
-    let onCameraIdle:
-    (Double, Double) -> Void
+    let onCameraIdle: (Double, Double) -> Void
 
     func makeCoordinator() -> Coordinator {
-
         Coordinator(self)
     }
 
-    func makeUIView(
-        context: Context
-    ) -> GMSMapView {
+    func makeUIView(context: Context) -> MKMapView {
 
-        let camera = GMSCameraPosition(
-            latitude: latitude,
-            longitude: longitude,
-            zoom: 15
-        )
+        let mapView = MKMapView(frame: .zero)
+        mapView.delegate = context.coordinator
+        mapView.showsUserLocation = true
 
-        let map =
-        GMSMapView(frame: .zero,
-                   camera: camera)
+       
+        mapView.setUserTrackingMode(.follow, animated: false)
 
-        map.delegate = context.coordinator
-
-        return map
+        return mapView
     }
 
     func updateUIView(
-        _ uiView: GMSMapView,
+        _ uiView: MKMapView,
         context: Context
     ) {
+        guard !context.coordinator.isUserInteracting else { return }
 
+        let newCenter = CLLocationCoordinate2D(
+            latitude: latitude,
+            longitude: longitude
+        )
+        let current = uiView.centerCoordinate
+        let threshold = 0.0001
+
+        guard abs(newCenter.latitude - current.latitude) > threshold ||
+              abs(newCenter.longitude - current.longitude) > threshold
+        else { return }
+
+        
+        if uiView.userTrackingMode != .none {
+            uiView.setUserTrackingMode(.none, animated: false)
+        }
+
+        let region = MKCoordinateRegion(
+            center: newCenter,
+            latitudinalMeters: 1000,
+            longitudinalMeters: 1000
+        )
+        uiView.setRegion(region, animated: true)
     }
 }
-

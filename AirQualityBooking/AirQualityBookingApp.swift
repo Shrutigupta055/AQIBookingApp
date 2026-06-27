@@ -13,7 +13,9 @@ struct AirQualityBookingApp: App {
             MapScreen(
                 viewModel: MapViewModel(
                     fetchAQIUseCase: container.fetchAQIUseCase,
-                    reverseGeocodeUseCase: container.reverseGeocodeUseCase
+                    reverseGeocodeUseCase: container.reverseGeocodeUseCase,
+                    createBookUseCase: container.createBookUseCase,
+                    historyUseCase: container.historyUseCase
                 )
             )
         }

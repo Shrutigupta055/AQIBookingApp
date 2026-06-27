@@ -8,7 +8,6 @@
 
 /* Begin PBXBuildFile section */
 		D39C29C52FEABCAB00D803D1 /* Alamofire in Frameworks */ = {isa = PBXBuildFile; productRef = D39C29C42FEABCAB00D803D1 /* Alamofire */; };
-		D39C29C72FEABCB000D803D1 /* GoogleMaps in Frameworks */ = {isa = PBXBuildFile; productRef = D39C29C62FEABCB000D803D1 /* GoogleMaps */; };
 		D39C2A7B2FEAC46B00D803D1 /* AppDelegate.swift.swift in Sources */ = {isa = PBXBuildFile; fileRef = D39C2A7A2FEAC46A00D803D1 /* AppDelegate.swift.swift */; };
 /* End PBXBuildFile section */
 
@@ -36,6 +35,25 @@
 		D39C2A7A2FEAC46A00D803D1 /* AppDelegate.swift.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		D338699C2FF04ACA0024C891 /* Exceptions for "AirQualityBookingTests" folder in "AirQualityBooking" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Mock/BookService.swift,
+				Mock/MockBookService.swift,
+			);
+			target = D39C29962FEABC1700D803D1 /* AirQualityBooking */;
+		};
+		D338699D2FF04ACA0024C891 /* Exceptions for "AirQualityBookingTests" folder in "AirQualityBookingTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Mock/BookService.swift,
+				Mock/MockBookService.swift,
+			);
+			target = D39C29A32FEABC1800D803D1 /* AirQualityBookingTests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		D39C29992FEABC1700D803D1 /* AirQualityBooking */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
@@ -44,6 +62,10 @@
 		};
 		D39C29A72FEABC1800D803D1 /* AirQualityBookingTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				D338699C2FF04ACA0024C891 /* Exceptions for "AirQualityBookingTests" folder in "AirQualityBooking" target */,
+				D338699D2FF04ACA0024C891 /* Exceptions for "AirQualityBookingTests" folder in "AirQualityBookingTests" target */,
+			);
 			path = AirQualityBookingTests;
 			sourceTree = "<group>";
 		};
@@ -59,7 +81,6 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D39C29C72FEABCB000D803D1 /* GoogleMaps in Frameworks */,
 				D39C29C52FEABCAB00D803D1 /* Alamofire in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
@@ -131,7 +152,6 @@
 			name = AirQualityBooking;
 			packageProductDependencies = (
 				D39C29C42FEABCAB00D803D1 /* Alamofire */,
-				D39C29C62FEABCB000D803D1 /* GoogleMaps */,
 			);
 			productName = AirQualityBooking;
 			productReference = D39C29972FEABC1700D803D1 /* AirQualityBooking.app */;
@@ -217,7 +237,6 @@
 			minimizedProjectReferenceProxies = 1;
 			packageReferences = (
 				D39C29C12FEABC7500D803D1 /* XCRemoteSwiftPackageReference "Alamofire" */,
-				D39C29C22FEABC9400D803D1 /* XCRemoteSwiftPackageReference "ios-maps-sdk" */,
 			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = D39C29982FEABC1700D803D1 /* Products */;
@@ -607,14 +626,6 @@
 				minimumVersion = 5.12.0;
 			};
 		};
-		D39C29C22FEABC9400D803D1 /* XCRemoteSwiftPackageReference "ios-maps-sdk" */ = {
-			isa = XCRemoteSwiftPackageReference;
-			repositoryURL = "https://github.com/googlemaps/ios-maps-sdk";
-			requirement = {
-				kind = upToNextMajorVersion;
-				minimumVersion = 10.14.0;
-			};
-		};
 /* End XCRemoteSwiftPackageReference section */
 
 /* Begin XCSwiftPackageProductDependency section */
@@ -622,11 +633,6 @@
 			isa = XCSwiftPackageProductDependency;
 			package = D39C29C12FEABC7500D803D1 /* XCRemoteSwiftPackageReference "Alamofire" */;
 			productName = Alamofire;
-		};
-		D39C29C62FEABCB000D803D1 /* GoogleMaps */ = {
-			isa = XCSwiftPackageProductDependency;
-			package = D39C29C22FEABC9400D803D1 /* XCRemoteSwiftPackageReference "ios-maps-sdk" */;
-			productName = GoogleMaps;
 		};
 /* End XCSwiftPackageProductDependency section */
 	};

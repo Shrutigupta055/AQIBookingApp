@@ -1,36 +1,17 @@
-//
-//  AirQualityBookingTests.swift
-//  AirQualityBookingTests
-//
-//  Created by Shruti Gupta on 23/06/26.
-//
-
 import XCTest
+import SwiftUI
 @testable import AirQualityBooking
 
-final class AirQualityBookingTests: XCTestCase {
+// MARK: - Mock Use Cases
 
-    override func setUpWithError() throws {
-        // Put setup code here. This method is called before the invocation of each test method in the class.
+final class MockFetchAQIUseCase: FetchAQIUseCase {
+    var stubbedResult: Int = 42
+    var shouldFail = false
+    var callCount = 0
+
+    func execute(latitude: Double, longitude: Double) async throws -> Int {
+        callCount += 1
+        if shouldFail { throw URLError(.badServerResponse) }
+        return stubbedResult
     }
-
-    override func tearDownWithError() throws {
-        // Put teardown code here. This method is called after the invocation of each test method in the class.
-    }
-
-    func testExample() throws {
-        // This is an example of a functional test case.
-        // Use XCTAssert and related functions to verify your tests produce the correct results.
-        // Any test you write for XCTest can be annotated as throws and async.
-        // Mark your test throws to produce an unexpected failure when your test encounters an uncaught error.
-        // Mark your test async to allow awaiting for asynchronous code to complete. Check the results with assertions afterwards.
-    }
-
-    func testPerformanceExample() throws {
-        // This is an example of a performance test case.
-        self.measure {
-            // Put the code you want to measure the time of here.
-        }
-    }
-
 }

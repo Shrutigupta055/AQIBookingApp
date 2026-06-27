@@ -1,38 +1,44 @@
 import Foundation
-import GoogleMaps
+import MapKit
 
 
-extension GoogleMapView {
+extension AppleMapView {
 
     final class Coordinator:
     NSObject,
-    GMSMapViewDelegate {
+    MKMapViewDelegate {
 
-        private let parent:
-        GoogleMapView
+        private let parent: AppleMapView
+        var isUserInteracting = false
 
         init(
-            _ parent: GoogleMapView
+            _ parent: AppleMapView
         ) {
             self.parent = parent
         }
 
         func mapView(
-            _ mapView: GMSMapView,
-            idleAt position: GMSCameraPosition
+            _ mapView: MKMapView,
+            regionWillChangeAnimated animated: Bool
         ) {
+            isUserInteracting = true
+        }
 
-            parent.latitude =
-            position.target.latitude
+        func mapView(
+            _ mapView: MKMapView,
+            regionDidChangeAnimated animated: Bool
+        ) {
+            isUserInteracting = false
 
-            parent.longitude =
-            position.target.longitude
+            let center = mapView.centerCoordinate
+
+            parent.latitude = center.latitude
+            parent.longitude = center.longitude
 
             parent.onCameraIdle(
-                position.target.latitude,
-                position.target.longitude
+                center.latitude,
+                center.longitude
             )
         }
     }
 }
-

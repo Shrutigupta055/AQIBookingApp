@@ -2,6 +2,7 @@ import Foundation
 import CoreLocation
 import Combine
 
+@MainActor
 final class LocationManager:
 NSObject,
 ObservableObject {
@@ -27,7 +28,7 @@ ObservableObject {
 extension LocationManager:
 CLLocationManagerDelegate {
 
-    func locationManager(
+    nonisolated func locationManager(
         _ manager: CLLocationManager,
         didUpdateLocations locations: [CLLocation]
     ) {
@@ -36,7 +37,8 @@ CLLocationManagerDelegate {
             return
         }
 
-        self.location = location.coordinate
+        Task { @MainActor [weak self] in
+            self?.location = location.coordinate
+        }
     }
 }
-

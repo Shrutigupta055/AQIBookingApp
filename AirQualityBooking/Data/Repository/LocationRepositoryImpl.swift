@@ -14,7 +14,7 @@ LocationRepository {
         longitude: Double
     ) async throws -> String {
 
-        if let cached = LocationCacheManager
+        if let cached = await LocationCacheManager
             .shared
             .get(
                 latitude: latitude,
@@ -43,7 +43,7 @@ LocationRepository {
             .map { $0.name }
             .joined(separator: ", ")
 
-        LocationCacheManager
+        await LocationCacheManager
             .shared
             .save(
                 latitude: latitude,
@@ -54,4 +54,3 @@ LocationRepository {
         return address
     }
 }
-

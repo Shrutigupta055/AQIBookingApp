@@ -9,15 +9,6 @@
         "revision" : "7595cbcf59809f9977c5f6378500de2ad73b7ddb",
         "version" : "5.12.0"
       }
-    },
-    {
-      "identity" : "ios-maps-sdk",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/googlemaps/ios-maps-sdk",
-      "state" : {
-        "revision" : "98096f0cd3524e7217fe36936dc1a0c738819f9c",
-        "version" : "10.14.0"
-      }
     }
   ],
   "version" : 3

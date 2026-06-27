@@ -6,15 +6,21 @@ struct AQIBadgeView: View {
 
     var body: some View {
 
-        HStack {
+        HStack(spacing: 6) {
 
             Text("aqi")
+                .font(.subheadline)
+                .foregroundStyle(.secondary)
 
             Text("\(value)")
+                .font(.title)
                 .bold()
+                .foregroundStyle(.primary)
         }
-        .padding()
+        .padding(.horizontal, 18)
+        .padding(.vertical, 12)
         .background(.white)
-        .cornerRadius(8)
+        .clipShape(RoundedRectangle(cornerRadius: 14))
+        .shadow(color: .black.opacity(0.14), radius: 10, y: 3)
     }
 }
