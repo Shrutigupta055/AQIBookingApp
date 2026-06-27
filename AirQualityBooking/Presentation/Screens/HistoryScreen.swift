@@ -34,7 +34,7 @@ struct HistoryScreen: View {
                     Text("Total Price")
                         .font(.caption)
                         .foregroundStyle(.secondary)
-                    Text("₩\(Int(totalPrice))")
+                    Text("₹\(Int(totalPrice))")
                         .font(.title)
                         .bold()
                 }
@@ -91,7 +91,7 @@ struct HistoryScreen: View {
                     .lineLimit(1)
             }
 
-            Text("₩\(Int(book.price))")
+            Text("₹\(Int(book.price))")
                 .font(.caption)
                 .foregroundStyle(.secondary)
         }

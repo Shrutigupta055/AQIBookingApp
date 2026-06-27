@@ -20,7 +20,7 @@ struct BookConfirmView: View {
                     Text("price")
                         .foregroundStyle(.secondary)
                     Spacer()
-                    Text("₩\(Int(book.price))")
+                    Text("₹\(Int(book.price))")
                         .bold()
                 }
                 .padding()
